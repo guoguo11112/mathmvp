@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit local secrets and env (do NOT commit secrets)
+.streamlit/secrets.toml
+.env
+
+# Local logs / generated files
+math_log.csv
